@@ -3,4 +3,4 @@ name = "SigmaOS-try"
 tier = 4
 description = "Try SigmaOS in a container/VM"
 contracts = ['try-launcher', 'demo-session-manager', 'ramdisk-persistence']
-upstream_inspirations = ['https://github.com/omacom/try-omarchy']
+upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/try-sigmaos']
