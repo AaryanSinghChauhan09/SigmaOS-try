@@ -4,3 +4,9 @@ tier = 4
 description = "Try SigmaOS in a container/VM"
 contracts = ['try-launcher', 'demo-session-manager', 'ramdisk-persistence']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/try-sigmaos']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-ISO"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-ISO (working implementation); repo archived (reversible via unarchive)."
