@@ -1,5 +1,9 @@
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum LiveSessionMode { LiveDemoRamdisk, DirectInstall, SafeGraphicsMode }
+pub enum LiveSessionMode {
+    LiveDemoRamdisk,
+    DirectInstall,
+    SafeGraphicsMode,
+}
 
 pub struct TryLauncherConfig {
     pub mode: LiveSessionMode,
@@ -8,7 +12,10 @@ pub struct TryLauncherConfig {
 
 impl TryLauncherConfig {
     pub fn live_default() -> Self {
-        Self { mode: LiveSessionMode::LiveDemoRamdisk, toram: true }
+        Self {
+            mode: LiveSessionMode::LiveDemoRamdisk,
+            toram: true,
+        }
     }
 }
 
