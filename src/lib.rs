@@ -63,7 +63,7 @@ impl TryLauncherConfig {
     /// archiso-style: `archisobasedir`, `archisolabel`, `cow_*`.
     pub fn cmdline(&self) -> String {
         let mut parts: Vec<String> = vec![
-            format!("archisobasedir=arch",),
+            "archisobasedir=arch".to_string(),
             format!("archisolabel={}", self.media_label),
             "cow_spacesize=4G".to_string(),
         ];
