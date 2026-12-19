@@ -1,6 +1,6 @@
 ---
 name: sigmaos-try-maintenance
-description: Maintain SigmaOS-try (system): Try SigmaOS in a container/VM
+description: "Maintain SigmaOS-try (system): Try SigmaOS in a container/VM"
 ---
 
 # SigmaOS-try Maintenance & Parity Skill
