@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 1 source file(s), ~165 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-ISO`
+
+Thin scaffold/placeholder consolidated into SigmaOS-ISO (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
