@@ -10,7 +10,7 @@ Apply this skill when aligning `SigmaOS-try` (`Virtualization, Containers & App 
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian unprivileged user namespaces, `qemu-system`/`libvirt`, and OCI container isolation
-- **Linux Mint Benchmark:** Linux Mint sandboxed app-runner ergonomics and safe host-mount defaults
+- **Linux Mint Benchmark:** Qubes OS compartment/disposable-VM isolation (`sys-net`/`sys-firewall`/`qrexec`), Fedora Toolbox/Podman, and Mint sandboxed app-runner ergonomics
 - **Contract:** `provides`: none · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
